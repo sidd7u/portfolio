@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siddharth R | Portfolio</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--neon-blue:#00f3ff;
+--neon-pink:#ff00ea;
+--neon-purple:#9d00ff;
+--dark-bg:#0a0a0f;
+--card-bg:#151520;
+--text-light:#e0e0e0;
+--text-dim:#a0a0b0;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:var(--dark-bg);
+color:var(--text-light);
+overflow-x:hidden;
+}
+
+/* Background */
+.bg-animation{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-1;
+background:linear-gradient(45deg,#0a0a0f,#1a0a2e,#0a0a0f);
+}
+
+.grid-overlay{
+position:fixed;
+width:100%;
+height:100%;
+background-image:
+linear-gradient(rgba(0,243,255,0.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(0,243,255,0.03) 1px, transparent 1px);
+background-size:50px 50px;
+animation:gridMove 20s linear infinite;
+z-index:-1;
+}
+
+@keyframes gridMove{
+100%{transform:translate(50px,50px);}
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:4.5rem;
+font-weight:900;
+background:linear-gradient(135deg,var(--neon-blue),var(--neon-pink));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+color:var(--text-dim);
+font-size:1.4rem;
+margin-top:1rem;
+}
+
+/* Sections */
+section{
+padding:5rem 2rem;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+font-size:2.5rem;
+text-align:center;
+margin-bottom:3rem;
+}
+
+/* ABOUT */
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:3rem;
+align-items:center;
+}
+
+.profile-img{
+width:250px;
+height:250px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid var(--neon-blue);
+box-shadow:0 0 25px var(--neon-blue);
+}
+
+.about-text p{
+line-height:1.7;
+color:var(--text-dim);
+margin-bottom:1rem;
+}
+
+/* SKILLS */
+.skills-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:2rem;
+}
+
+.skill-card{
+background:var(--card-bg);
+padding:2rem;
+border-radius:15px;
+border:1px solid rgba(0,243,255,0.3);
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px var(--neon-blue);
+}
+
+.skill-card h3{
+color:var(--neon-pink);
+margin-bottom:1rem;
+}
+
+.skill-tags{
+display:flex;
+flex-wrap:wrap;
+gap:0.7rem;
+}
+
+.skill-tags span{
+border:1px solid var(--neon-blue);
+padding:6px 12px;
+border-radius:20px;
+color:var(--neon-blue);
+font-size:0.9rem;
+}
+
+/* PROJECTS */
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:2rem;
+}
+
+.project-card{
+background:var(--card-bg);
+padding:2rem;
+border-radius:15px;
+border:1px solid rgba(255,0,234,0.3);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:scale(1.05);
+box-shadow:0 0 35px var(--neon-pink);
+}
+
+.project-card h4{
+color:var(--neon-pink);
+margin-bottom:0.5rem;
+}
+
+.project-card p{
+color:var(--text-dim);
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:block;
+margin-top:10px;
+color:var(--neon-blue);
+text-decoration:none;
+}
+
+/* Responsive */
+@media(max-width:768px){
+.about-grid{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero h1{
+font-size:3rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg-animation"></div>
+<div class="grid-overlay"></div>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>SIDDHARTH R</h1>
+<p>A Fresher Passionate About Technology & Ready to Start My Professional Journey</p>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section>
+<h2 class="section-title">Objective</h2>
+
+<div class="about-grid">
+
+<div style="text-align:center;">
+<img src="profile.jpeg" class="profile-img">
+</div>
+
+<div class="about-text">
+<p>
+Motivated and enthusiastic fresher seeking an opportunity to begin my professional career in the IT industry. I am eager to apply my technical knowledge, learn new technologies, and contribute effectively to organizational growth.
+</p>
+
+<p>
+I am passionate about cloud technologies, automation, and software development. I am a quick learner with strong problem-solving abilities and a desire to continuously upgrade my technical skills.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section>
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill-card">
+<h3>Programming Languages</h3>
+<div class="skill-tags">
+<span>Python</span>
+<span>SQL</span>
+<span>HTML</span>
+<span>CSS</span>
+</div>
+</div>
+
+<div class="skill-card">
+<h3>Tools & Technologies</h3>
+<div class="skill-tags">
+<span>Docker</span>
+<span>Kubernetes</span>
+<span>WinSCP</span>
+<span>PuTTY</span>
+<span>Linux</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+<h2 class="section-title">Projects</h2>
+
+<div class="projects-grid">
+
+<div class="project-card">
+<h4>Blockchain Enhanced AES Framework for Cloud Data Security</h4>
+<p>
+Developed a secure cloud storage framework by integrating Blockchain technology with AES encryption. The system enhances data confidentiality, integrity, and transparency while preventing unauthorized access.
+</p>
+</div>
+
+<div class="project-card">
+<h4>AI Driven Fraud Detection for Digital Payments</h4>
+<p>
+Designed a machine learning based fraud detection system that analyzes transaction patterns and identifies suspicious activities in real-time to improve financial transaction security.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+<h2 class="section-title">Contact</h2>
+
+<a href="mailto:siddharthrameshbabu07@gmail.com">📧 siddharthrameshbabu07@gmail.com</a>
+<a href="https://github.com/sidd7u" target="_blank">💻 github.com/sidd7u</a>
+<a href="https://www.linkedin.com/in/siddharthrameshbabu/" target="_blank">💼 LinkedIn</a>
+
+</section>
+
+</body>
+</html>
